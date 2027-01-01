@@ -35,7 +35,7 @@ class InlineStylesheet {
             if (modifier != null && (typeof modifier !== 'object' || Array.isArray(modifier))) {
                 throw new Error(
                     `InlineStylesheet expects to be created with modifier styles defined as an object.
-          You've provide modifier styles of type ${typeof modifier}`,
+          You've provided modifier styles of type ${typeof modifier}`,
                 );
             }
 
@@ -44,12 +44,12 @@ class InlineStylesheet {
 
         throw new Error(
             `InlineStylesheet expects to be created with base styles as a string or used as tagged template literal.
-      You've provide base styles of type ${typeof base}`,
+      You've provided base styles of type ${typeof base}`,
         );
     }
 
     /**
-     * Concatinates the given modifier style declarations with existing style declarations and returns a new InlineStylesheet instance
+     * Concatenates the given modifier style declarations with existing style declarations and returns a new InlineStylesheet instance
      * @param  {Object} modifier The style definitions for modifiers that should be merged
      * @return {InlineStylesheet}  Returns a new instance of InlineStylesheet
      */
@@ -65,7 +65,7 @@ class InlineStylesheet {
         }
 
         throw new Error(
-            `InlineStylesheet expects to be concatinated with another InlineStylesheet instance or modifier styles.
+            `InlineStylesheet expects to be concatenated with another InlineStylesheet instance or modifier styles.
       You haven't provided any.`,
         );
     }

@@ -72,7 +72,7 @@ describe('supports instantiation', () => {
     });
 });
 
-test('support concatination after creation', () => {
+test('support concatenation after creation', () => {
     const styles = InlineStylesheet.create(
         `
       font-size: 12px;

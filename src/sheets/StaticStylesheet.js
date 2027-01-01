@@ -39,7 +39,7 @@ export default class StaticStylesheet {
     }
 
     /**
-     * Detects if the given node holds actual style definition or is hosting nested definitions and therefore acting as a entrypoint
+     * Detects if the given node holds actual style definition or is hosting nested definitions and therefore acting as an entrypoint
      * @private
      * @param  {any} node The node to test on
      * @return {Boolean}  Returns true if the given node is an entrypoint and false if it is a style definition
