@@ -1,7 +1,7 @@
 import camelCase from 'lodash/camelCase';
 
 /**
- * Translates the given css string declaration in to js object syntax
+ * Translates the given css string declaration into js object syntax
  * @param  {string} css       The css style declaration to be translated
  * @return {Object}           Returns a native Javascript object
  */
